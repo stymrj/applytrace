@@ -1,0 +1,16 @@
+{
+  // AWS Amplify Gen3 hosting config for ApplyTrace.
+  // Deploy with the Amplify skill (AWS Agent Toolkit):
+  //   aws amplifygen3 create --name applytrace
+  //   aws amplifygen3 deploy            (preview)
+  //   aws amplifygen3 deploy --env production   (only with Satyam's yes)
+  // See README.md "Deploy on Amplify" for the full steps.
+  "app": {
+    "name": "applytrace",
+    "compute": {
+      "platform": "framework",
+      "framework": "vite",
+      "command": "npm run build"
+    }
+  }
+}
