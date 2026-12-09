@@ -9,7 +9,7 @@ when you have been ghosted — instead of leaving you to guess.
 Built for the AWS Builder Center **“Amplify Your Ideas”** hackathon,
 category **#workplace-efficiency**. Deployed on the Amplify free tier.
 
-> The story behind it: 728 LinkedIn + 272 Naukri + 506 Indeed applications,
+> The story behind it: 729 LinkedIn + 282 Naukri + 506 Indeed applications,
 > most answered with silence — including duplicate applies to the same role,
 > roles applied to despite asking for 4+ years of experience, and offers whose
 > headline CTC hid 40% variable pay. ApplyTrace is the tool that hunt needed.
@@ -140,26 +140,32 @@ aws agent-toolkit add-skill --skill-name aws-amplify   # needs AWS CLI v2
 npx skills add aws/agent-toolkit-for-aws --skill aws-amplify
 ```
 
-Install record for this build:
+Install record for this build (verified Dec 9, 2026):
 
-- Command run on this machine (Dec 9, 2026):
-  `npx skills add aws/agent-toolkit-for-aws --skill aws-amplify`
-- Skill location: `~/.claude/skills/aws-amplify/SKILL.md`
-- Status at v1 build time: install started Dec 9, 2026 10:36 IST and was
-  still running when v1 was written (slow download from this VM). Re-run the
-  command above and confirm the skill folder exists before the deploy step;
-  update this section with the terminal output when it lands.
+- Source: `aws/agent-toolkit-for-aws` @ `c24053b`, skill `aws-amplify`
+  (`skills/core-skills/aws-amplify/SKILL.md`, 123 lines)
+- Installed at: `~/.claude/skills/aws-amplify/SKILL.md` (verified present)
+- How it landed: the `npx skills add ...` install was killed twice by
+  runtime restarts, and `aws agent-toolkit add-skill` refuses on this
+  machine ("No supported AI coding agents found" — no Claude Code, Kiro or
+  Cursor installed here). Installed instead from the official repo with
+  `git clone --depth 1 https://github.com/aws/agent-toolkit-for-aws` plus a
+  copy of the skill folder — same files, verified present.
+- The app follows the skill's Gen 3 patterns (`amplify.jsonc`,
+  `aws amplifygen3 create` / `deploy`); AWS CLI v2.43.5 is installed for the
+  deploy step.
 
 ## Hackathon submission checklist
 
 - [x] Web app built with the Amplify skill (this repo)
-- [ ] Live public URL on Amplify free tier (needs AWS credentials — see NEEDS_SATYAM.md)
-- [ ] GitHub repo public: `stymrj/applytrace` (created Dec 9, 2026 — push pending)
+- [ ] Live public URL on Amplify free tier (needs the owner's AWS credentials — deploy commands are in "Deploy on Amplify" above)
+- [x] GitHub repo public: `stymrj/applytrace` (created Dec 9, 2026; v1 pushed, commit `0772f6f1`)
 - [ ] Demo video < 3 min
 - [ ] Article 500+ words on Builder Center, tagged #workplace-efficiency
 - [ ] Submitted by Jan 15, 2027 11:59 PM PST (Jan 16, 2027 1:29 PM IST)
 
 ## Status
 
-v1 — Dec 9, 2026. See `NEEDS_SATYAM.md` for the steps only the owner can do
-(AWS credentials, repo push approval, video, final submit).
+v1 — Dec 9, 2026 (commit `0772f6f1`; tests 50/50, production build green).
+Still open: live Amplify URL (needs the owner's AWS credentials), demo video
+under 3 minutes, 500+ word article, final submit.

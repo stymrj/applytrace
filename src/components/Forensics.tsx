@@ -282,7 +282,7 @@ export default function Forensics({
               and draft the follow-up email for you.
             </p>
             <p className="mt-2 text-sm leading-relaxed text-slate-400">
-              Built from a real hunt: 728 LinkedIn + 272 Naukri + 506 Indeed
+              Built from a real hunt: 729 LinkedIn + 282 Naukri + 506 Indeed
               applications, most of them answered with silence. This tool exists so
               the next 100 applications go to roles worth applying to.
             </p>

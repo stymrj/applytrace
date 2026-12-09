@@ -154,7 +154,7 @@ export default function App() {
           hackathon (#workplace-efficiency). The forensics engine is deterministic
           and runs entirely in your browser — no backend, no tracking, no account.
           Salary in-hand figures are estimates, not tax advice. Demo data is
-          fictional; the 728 LinkedIn + 272 Naukri + 506 Indeed applications behind
+          fictional; the 729 LinkedIn + 282 Naukri + 506 Indeed applications behind
           this product are real.
         </p>
       </footer>
